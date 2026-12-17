@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "product": "GCP Idle Finder",
+  "project": "sample-project",
+  "collected_at": "2026-12-11T14:00:00+00:00",
+  "read_only": true,
+  "errors": [
+    {
+      "check": "storage_buckets",
+      "command": "gcloud storage buckets list --project=sample-project --format=json --quiet",
+      "error": "Cloud Storage API is disabled or has not been used in this project; check not completed."
+    }
+  ],
+  "instances": [
+    {
+      "name": "old-reporting-vm",
+      "zone": "https://www.googleapis.com/compute/v1/projects/sample-project/zones/us-central1-a",
+      "status": "TERMINATED",
+      "machineType": "https://www.googleapis.com/compute/v1/projects/sample-project/zones/us-central1-a/machineTypes/n2-standard-4",
+      "creationTimestamp": "2026-08-01T12:00:00.000-04:00",
+      "disks": [
+        {
+          "boot": true
+        },
+        {
+          "boot": false
+        }
+      ]
+    }
+  ],
+  "disks": [
+    {
+      "name": "orphaned-data-disk",
+      "zone": "https://www.googleapis.com/compute/v1/projects/sample-project/zones/us-central1-a",
+      "sizeGb": "500",
+      "users": [],
+      "creationTimestamp": "2026-09-01T12:00:00.000-04:00"
+    },
+    {
+      "name": "recent-test-disk",
+      "zone": "https://www.googleapis.com/compute/v1/projects/sample-project/zones/us-east1-b",
+      "sizeGb": "50",
+      "users": [],
+      "creationTimestamp": "2026-12-05T12:00:00.000-05:00"
+    }
+  ],
+  "addresses": [
+    {
+      "name": "unused-static-ip",
+      "region": "https://www.googleapis.com/compute/v1/projects/sample-project/regions/us-central1",
+      "status": "RESERVED",
+      "addressType": "EXTERNAL",
+      "users": [],
+      "creationTimestamp": "2026-08-15T12:00:00.000-04:00"
+    }
+  ],
+  "snapshots": [
+    {
+      "name": "pre-migration-snapshot",
+      "status": "READY",
+      "storageBytes": 107374182400,
+      "storageLocations": [
+        "us-central1"
+      ],
+      "creationTimestamp": "2026-05-01T12:00:00.000-04:00"
+    }
+  ],
+  "images": [
+    {
+      "name": "golden-image-2025",
+      "status": "READY",
+      "archiveSizeBytes": 21474836480,
+      "creationTimestamp": "2025-12-01T12:00:00.000-05:00"
+    }
+  ],
+  "run_services": [
+    {
+      "metadata": {
+        "name": "warm-api",
+        "labels": {
+          "cloud.googleapis.com/location": "us-central1"
+        },
+        "annotations": {
+          "run.googleapis.com/minScale": "1"
+        },
+        "creationTimestamp": "2026-06-01T12:00:00Z"
+      },
+      "spec": {
+        "template": {
+          "metadata": {
+            "annotations": {
+              "autoscaling.knative.dev/minScale": "1"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "forwarding_rules": [],
+  "backend_services": [],
+  "storage_buckets": [],
+  "recommendations": [
+    {
+      "description": "Save cost by stopping idle VM 'batch-worker-3'.",
+      "stateInfo": {
+        "state": "ACTIVE"
+      },
+      "_idle_finder_recommender": "google.compute.instance.IdleResourceRecommender",
+      "_idle_finder_location": "us-central1-a",
+      "primaryImpact": {
+        "category": "COST",
+        "costProjection": {
+          "cost": {
+            "currencyCode": "USD",
+            "units": "-118",
+            "nanos": -500000000
+          },
+          "duration": "2592000s"
+        }
+      }
+    }
+  ]
+}
