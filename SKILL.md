@@ -15,12 +15,22 @@ Read-only review of **unattached disks** and **unused reserved IPs** in one proj
 - No invented prices. This edition shows no dollar estimates; write "cost not estimated".
 - Keep the inventory and report local; they contain resource names and project IDs.
 
+## Script Location & Execution
+Locate this skill's installation directory (e.g. `~/.claude/skills/gcp-idle-finder-lite/`, `~/.agents/skills/gcp-idle-finder-lite/`, or the directory containing this `SKILL.md`).
+Set `SKILL_DIR` to that directory path when executing scripts.
+
 ## Workflow
-1. Read `references/permissions.md`; confirm read-only access.
-2. `python3 scripts/collect_inventory.py --project PROJECT_ID --out inventory.json`
+1. Read `<SKILL_DIR>/references/permissions.md`; confirm read-only access.
+2. Run the collector:
+   ```bash
+   python3 <SKILL_DIR>/scripts/collect_inventory.py --project PROJECT_ID --out inventory.json
+   ```
 3. A failed check means "not checked", never "no waste found". Say which checks failed.
-4. `python3 scripts/analyze_inventory.py inventory.json --out-dir report`
-5. Read `references/rules.md`. Review each finding against labels, owners and exclusions; resources under 14 days old are labelled Preliminary.
+4. Run the analyzer:
+   ```bash
+   python3 <SKILL_DIR>/scripts/analyze_inventory.py inventory.json --out-dir report
+   ```
+5. Read `<SKILL_DIR>/references/rules.md`. Review each finding against labels, owners and exclusions; resources under 14 days old are labelled Preliminary.
 6. Deliver `report/report.md`: scope, what was and was not checked, the candidates with evidence, and for each a decision: keep, snapshot/archive first, or delete after approval. Do not execute cleanup.
 
 ## Not in this edition

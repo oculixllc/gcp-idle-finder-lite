@@ -14,13 +14,20 @@
 Install directly into your AI coding agent via the Agent Skills CLI:
 
 ```bash
+# Install globally for all agents (Claude Code, Gemini CLI, Cursor, Codex)
+npx skills add oculixllc/gcp-idle-finder-lite -g -a '*'
+
+# Or install globally for Claude Code specifically:
+npx skills add oculixllc/gcp-idle-finder-lite -g -a claude-code
+
+# Or install to current project only:
 npx skills add oculixllc/gcp-idle-finder-lite
 ```
 
 ### Manual Installation
 
-- **Claude Code:** Copy this folder into `~/.claude/skills/gcp-idle-finder-lite/`
-- **Gemini CLI / Antigravity:** Copy this folder into `~/.gemini/skills/gcp-idle-finder-lite/` (or `.agents/skills/gcp-idle-finder-lite/`)
+- **Claude Code:** Copy this repository into `~/.claude/skills/gcp-idle-finder-lite/`
+- **Gemini CLI / Antigravity:** Copy this repository into `~/.gemini/skills/gcp-idle-finder-lite/` (or `.agents/skills/gcp-idle-finder-lite/`)
 
 ---
 
