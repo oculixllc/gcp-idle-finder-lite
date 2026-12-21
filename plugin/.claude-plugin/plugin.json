@@ -1,8 +1,8 @@
 {
   "name": "gcp-idle-finder-lite",
-  "displayName": "GCP Idle Finder Lite",
-  "version": "1.0.2",
-  "description": "Read-only GCP cost-waste triage tool. Detects unattached disks and unused static IP penalties with zero data exfiltration.",
+  "displayName": "Oculix GCP Idle Finder Lite",
+  "version": "1.0.3",
+  "description": "Read-only GCP cost-waste triage tool by Oculix. Detects unattached disks and unused static IP penalties with zero data exfiltration.",
   "author": {
     "name": "Oculix LLC",
     "url": "https://oculix.io"
