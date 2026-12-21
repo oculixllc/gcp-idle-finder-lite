@@ -1,0 +1,34 @@
+{
+  "name": "gcp-idle-finder-lite",
+  "displayName": "GCP Idle Finder Lite",
+  "version": "1.0.2",
+  "description": "Read-only GCP cost-waste triage tool. Detects unattached disks and unused static IP penalties with zero data exfiltration.",
+  "author": {
+    "name": "Oculix LLC",
+    "url": "https://oculix.io"
+  },
+  "homepage": "https://oculix.io/skills/gcp-idle-finder/",
+  "repository": "https://github.com/oculixllc/gcp-idle-finder-lite",
+  "license": "MIT",
+  "keywords": [
+    "gcp",
+    "google-cloud",
+    "finops",
+    "cost-optimization",
+    "read-only",
+    "privacy"
+  ],
+  "commands": [
+    {
+      "name": "gcp-idle-finder-lite",
+      "description": "Scan a Google Cloud project for unattached disks and unused reserved IPs",
+      "entrypoint": "SKILL.md"
+    }
+  ],
+  "skills": [
+    {
+      "name": "gcp-idle-finder-lite",
+      "path": "SKILL.md"
+    }
+  ]
+}
