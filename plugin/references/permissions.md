@@ -4,7 +4,7 @@ Use the least-privilege read-only access your organization allows. Exact role av
 
 Typical viewer roles to discuss with the owner:
 
-- `roles/compute.viewer` for instances, disks, addresses, snapshots, and images
+- `roles/compute.viewer` for Compute Engine resources (instances, disks, addresses, snapshots)
 - `roles/cloudsql.viewer` for Cloud SQL inventory
 - `roles/container.viewer` for GKE inventory
 - `roles/run.viewer` for Cloud Run inventory
