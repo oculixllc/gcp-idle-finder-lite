@@ -1,6 +1,6 @@
 {
   "name": "gcp-idle-finder-lite",
-  "version": "1.0.2",
+  "version": "1.0.5",
   "description": "Read-only Google Cloud cost-waste triage for unattached disks and unused static IP addresses.",
   "author": {
     "name": "Oculix LLC",

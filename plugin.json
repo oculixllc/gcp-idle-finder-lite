@@ -1,7 +1,7 @@
 {
   "name": "gcp-idle-finder-lite",
   "displayName": "Oculix GCP Idle Finder Lite",
-  "version": "1.0.2",
+  "version": "1.0.5",
   "description": "Read-only Google Cloud cost-waste triage for unattached disks and unused static IP addresses with zero data exfiltration.",
   "author": {
     "name": "Oculix",
@@ -14,6 +14,7 @@
   },
   "suggestedPrompts": [
     "Scan project my-prod-project for unattached disks and unused static IPs",
-    "Run /gcp-idle-finder-lite on my active Google Cloud project"
+    "Run /gcp-idle-finder-lite on my active Google Cloud project",
+    "Find idle GCP resources and generate a markdown waste report"
   ]
 }
