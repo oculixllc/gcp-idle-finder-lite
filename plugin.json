@@ -1,0 +1,19 @@
+{
+  "name": "gcp-idle-finder-lite",
+  "displayName": "Oculix GCP Idle Finder Lite",
+  "version": "1.0.2",
+  "description": "Read-only Google Cloud cost-waste triage for unattached disks and unused static IP addresses with zero data exfiltration.",
+  "author": {
+    "name": "Oculix",
+    "url": "https://oculix.io"
+  },
+  "homepage": "https://oculix.io/skills/gcp-idle-finder/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oculixllc/gcp-idle-finder-lite"
+  },
+  "suggestedPrompts": [
+    "Scan project my-prod-project for unattached disks and unused static IPs",
+    "Run /gcp-idle-finder-lite on my active Google Cloud project"
+  ]
+}
